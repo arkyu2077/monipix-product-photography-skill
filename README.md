@@ -8,12 +8,12 @@ Powered by **Monipix** Remote MCP (`https://product-photography.plugins.monipix.
 
 ### Gemini CLI
 ```bash
-gemini extensions install https://github.com/arkyu2077/monipix-product-photography-skill
+gemini extensions install https://github.com/monipix/ai-product-photography-skill
 ```
 
 ### Google Antigravity
 ```bash
-agy plugin install https://github.com/arkyu2077/monipix-product-photography-skill
+agy plugin install https://github.com/monipix/ai-product-photography-skill
 ```
 
 ### Direct Remote MCP (Any MCP Client)
