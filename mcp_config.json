@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "monipix-product-photography": {
+    "api": {
       "serverUrl": "https://product-photography.plugins.monipix.com/mcp"
     }
   }

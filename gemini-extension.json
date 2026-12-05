@@ -1,6 +1,6 @@
 {
   "name": "monipix-product-photography",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Turn a product image into polished commercial photography with Monipix.",
   "contextFileName": "rules/GEMINI.md",
   "mcpServers": {
