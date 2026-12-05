@@ -1,0 +1,12 @@
+{
+  "name": "monipix-product-photography",
+  "version": "1.0.0",
+  "description": "Turn a product image into polished commercial photography with Monipix.",
+  "contextFileName": "rules/GEMINI.md",
+  "mcpServers": {
+    "monipix-product-photography": {
+      "httpUrl": "https://product-photography.plugins.monipix.com/mcp",
+      "authProviderType": "dynamic_discovery"
+    }
+  }
+}
